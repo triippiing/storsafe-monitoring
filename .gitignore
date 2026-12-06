@@ -31,3 +31,7 @@ monitoring/dashboards-live/
 
 # Superpowers plan workspaces (ledgers, briefs, review packages)
 .superpowers/
+
+# Claude Code working notes and plans (kept locally, not published)
+CLAUDE.md
+docs/superpowers/

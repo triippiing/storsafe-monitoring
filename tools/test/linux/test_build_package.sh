@@ -14,6 +14,7 @@ assert_grep "$tmp/list" '^-rw-r--r-- .* StorSafeMonitoring/linux/systemd/storsaf
 assert_grep "$tmp/list" ' StorSafeMonitoring/Export-StorSafeMetrics.ps1$'
 assert_not_grep "$tmp/list" ' StorSafeMonitoring/tools/'
 assert_not_grep "$tmp/list" ' StorSafeMonitoring/\.\(github\|superpowers\)/'
+assert_not_grep "$tmp/list" ' StorSafeMonitoring/CLAUDE.md$'
 assert_grep "$tmp/list" ' StorSafeMonitoring/monitoring/grafana/storsafe-datasource.yaml$'
 python3 -c "import zipfile,sys; print('\n'.join(zipfile.ZipFile(sys.argv[1]).namelist()))" "$repo/dist/StorSafe-monitoring-v$ver.zip" > "$tmp/zlist"
 zipn=$(grep -c . "$tmp/zlist")

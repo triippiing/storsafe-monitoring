@@ -15,7 +15,7 @@ SKIP_DIRS = {".git", ".github", ".superpowers", "tools", "docs", "dist", "promet
 # monitoring/grafana holds the provisioning files that ship.
 SKIP_TOP_DIRS = {"grafana", "node_exporter"}
 # StorSafe.config.json and monitoring/theme.json are a site's own (a clone that runs as an install has them).
-SKIP_FILES = {".gitignore", ".gitattributes", ".git", "StorSafe.config.json", "theme.json"}
+SKIP_FILES = {".gitignore", "CLAUDE.md", ".gitattributes", ".git", "StorSafe.config.json", "theme.json"}
 # Folders of a site under monitoring/: its theme's logo and the dashboards published from the package's.
 SKIP_SITE_DIRS = {os.path.join("monitoring", "theme"), os.path.join("monitoring", "dashboards-live")}
 # Runtime folders ship with only their README.txt, whatever a dev checkout has in them.
